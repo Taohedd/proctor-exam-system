@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: 'https://proctor-exam-system-production.up.railway.app/api',
+    baseURL: 'https://proctor-exam-system-1.onrender.com',
     headers: {
         'Content-Type': 'application/json',
     },
